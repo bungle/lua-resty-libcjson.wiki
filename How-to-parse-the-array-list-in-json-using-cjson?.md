@@ -15,3 +15,26 @@ I don't know how to get the elements in the 'members' attribute,can anyone help?
 		}
 	]
 }`
+
+```lua
+local json = require "resty.libcjson"
+local j = json.decode([[
+{
+	"members": [{
+			"id": 1,
+			"name": "Peter"
+		},
+		{
+			"id": 2,
+			"name": "John"
+		},
+		{
+			"id": 3,
+			"name": "Lucy"
+		}
+	]
+}
+]])
+
+print(j.members[1].id)
+```
