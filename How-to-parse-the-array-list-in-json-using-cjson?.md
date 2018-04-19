@@ -45,6 +45,6 @@ end
 ```
 
 
-I run your code in nginx,and got the error below,seems it's the [libcjson.lua](https://github.com/bungle/lua-resty-libcjson/blob/master/lib/resty/libcjson.lua)'s error:
+I download the the [libcjson.lua](https://github.com/bungle/lua-resty-libcjson/blob/master/lib/resty/libcjson.lua),and  run your code in nginx,and got the error below:
 
 `2018/04/19 21:36:56 [error] 79984#82660: *46877144 lua entry thread aborted: runtime error: ..._Windows_1.13.5.1001_64Bit\x64\nginx//resty\libcjson.lua:91: cannot resolve symbol 'cJSON_Parse'`
