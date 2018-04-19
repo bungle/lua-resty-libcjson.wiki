@@ -37,4 +37,9 @@ local j = json.decode([[
 ]])
 
 print(j.members[1].id)
+
+for _, member in ipairs(j.members) do
+  print(member.id)
+  print(member.name)
+end
 ```
